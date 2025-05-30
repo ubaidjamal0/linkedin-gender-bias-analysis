@@ -75,5 +75,7 @@ The dataset is composed of job advertisements from LinkedIn. For each ad, a labe
 ## Conclusion
 
 This project offers a scalable, transparent, and interdisciplinary approach to detecting bias in job advertisements. By combining large-scale data, computational methods, and theoretical insights from psychology and sociology, it demonstrates how linguistic patterns can perpetuate gender-based biases in labor markets. As recruitment increasingly takes place on digital platforms, ensuring inclusive language is a necessity. The insights generated using this project can be used to identify and reduce gender-based bias in job advertisements. Moreover, following the methodology of this project and using different types of lexicons, one can extend this research beyond its scope in order to study the prevalence of race-based, religion-based, and sexuality-based biases in online job advertisements.
-   
-In case of any questions regarding the project, please feel free to reach out to me at ubaidjamal@uchicago.edu,
+
+## How to recreate this project?   
+
+This findings of this project can be reproduced by utilizing the scripts available in the github repo. This project in particular stored the raw data in an S3 bucket using a parquet format; analysis was conducted on an EMR cluster that had one central node followed by 4 worker nodes. Given a larger dataset, the size of the cluster may be scaled up. In case of any queries, please feel free to reach out to me at ubaidjamal@uchicago.edu

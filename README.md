@@ -74,4 +74,6 @@ The dataset is composed of job advertisements from LinkedIn. For each ad, a labe
 
 ## Conclusion
 
-This project offers a scalable, transparent, and interdisciplinary approach to detecting bias in job advertisements. By combining large-scale data, computational methods, and theoretical insights from psychology and sociology, it demonstrates how linguistic patterns can perpetuate gender-based biases in labor markets. As recruitment increasingly takes place on digital platforms, ensuring inclusive language is a necessity. The insights generated using this project can be used to identify and reduce gender-based bias in job advertisements.
+This project offers a scalable, transparent, and interdisciplinary approach to detecting bias in job advertisements. By combining large-scale data, computational methods, and theoretical insights from psychology and sociology, it demonstrates how linguistic patterns can perpetuate gender-based biases in labor markets. As recruitment increasingly takes place on digital platforms, ensuring inclusive language is a necessity. The insights generated using this project can be used to identify and reduce gender-based bias in job advertisements. Moreover, following the methodology of this project and using different types of lexicons, one can extend this research beyond its scope in order to study the prevalence of race-based, religion-based, and sexuality-based biases in online job advertisements.
+   
+In case of any questions regarding the project, please feel free to reach out to me at ubaidjamal@uchicago.edu,
